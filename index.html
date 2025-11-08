@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bit Verde | TI Verde e descarte de e-lixo</title>
+    <link rel="icon" href="./assets/image/icon-bitverde.png" type="image/png">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <script src="./assets/js/script.js" defer> </script>
+  </head>
+  <body>
+    <header>
+      <div class="logo-container" id="logo-header">
+        <img class="logo-image" src="./assets/image/icon-bitverde.png" alt="logo">
+        <span class="logo-text">Bit Verde</span>
+      </div>
+      <button class="generic-button-1" id="about-button" onclick="showAbout()">
+        <span class="material-symbols-outlined" id="about-icon">question_mark</span>
+      </button>
+    </header>
+    <main>
+      <div id="content-container">
+        <div id="about-container">
+          <div class="close-container">
+            <button class="close-button" onclick="closeAbout()">
+              <span class="material-symbols-outlined close-icon">close</span>
+            </button>
+          </div>
+          <div class="generic-internal-container">
+            <p>O Bit Verde é um website desenvolvido como parte de um projeto acadêmico de extensão no Centro Universitário UniBrasil. O projeto possui quatro objetivos principais:</p>
+            <ul>
+              <li>Apresentar o conceito de TI Verde.</li>
+              <li>Concientizar sobre o lixo eletrônico (e-lixo) e seus impactos.</li>
+              <li>Orientar sobre o descarte adequado de e-lixo.</li>
+              <li>Indicar locais de coleta e pontos de reciclagem de e-lixo.</li>
+            </ul>
+          </div>
+          <div id="contact-container">
+            <div class="contact-info">
+              <span class="material-symbols-outlined contact-icon">mail</span>
+              <span class="contact-type">EMAIL</span>
+              <span>bitverde8@gmail.com</span>
+            </div>
+            <div class="contact-info">
+              <span class="material-symbols-outlined contact-icon">photo_camera</span>
+              <span class="contact-type">INSTAGRAM</span>
+              <span>@bitverde8</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h1 class="title-paragraph">TI Verde</h1>
+          <p>A Tecnologia da Informação Verde (também abreviada como TI Verde) é um conjunto de estratégias e práticas que buscam tornar a área da tecnologia mais sustentável, visando reduzir os impactos negativos da fabricação, uso e descarte dos equipamentos eletrônicos.</p>
+          <p>A TI Verde abrange o design e a fabricação dos produtos, tornando-os mais eficiente e diminuindo a quantidade de elementos nocivos. Também otimiza o consumo de energia, incentivando o uso de fontes renováveis de energias e reduzindo a necessidade do hardware físico por meio da virtualização dos servidores. Além disso, há o controle responsável do descarte de lixo eletrônico e a promoção da sustentabilidade.</p>
+          <p>Os benefícios da TI Verde englobam multiplas áreas. Na <b>econômia</b>, ela reduz os custos operacionais, diminui o consumo de energia e atenua a necessidade de materiais de escritório, tornarndo empresas mais eficientes e fortalecendo sua imagem no mercado. Deve-se enfatizar o reaproveitamento de peças e a manutenção adequada dos equipamentos, aumentado sua vida útil e evitando novos gastos com substituições. Na questão <b>ambiental</b>, os procedimentos contribuem para a preservação do meio ambiente e dos recursos que nele se encontram, suavizando a geração do lixo eletrônico e a geração de gases de efeito estufa. Por último, como resultados <b>sociais</b>, promove a conscientização ambiental, torna ambientes de trabalho mais eficientes e fomenta a inclusão digital, tudo isso garante que o avanço tecnológico ocorra de maneira ética e equilibrada como o bem-estar social.</p>
+          <h1 class="title-paragraph">Lixo eletrônico e seus impactos</h1>
+          <p>O conceito de lixo eletrônico (ou e-lixo) abrange todo resíduo originário de equipamentos eletrônicos que não possuem mais utilidade. Em outras palavras, e-lixo é qualquer resquício de aparelhos que quebraram, ficaram obsoletos ou que simplesmente foram descartados após serem substituídos.</p>
+          <p>O e-lixo inclui uma grande variedade de objetos, como:</p>
+          <ul>
+            <li>Celulares e tablets, assim como seus carregadores.</li>
+            <li>Computadores e seus acessórios, como monitores, teclados e mouses.</li>
+            <li>Eletrodomésticos, incluindo geladeiras, micro-ondas, ar-condicionado, entre outros.</li>
+            <li>Pilhas e baterias.</li>
+            <li>Placas eletrônicas, cabos e outros componentes internos.</li>
+          </ul>
+          <p>O e-lixo pode representar um grande perigo, pois o descarte inadequado de tal resulta em impactos diretos ao meio ambiente e à saúde pública. Isso ocorre devido a composição de seus componentes, que além de possuírem metais pesados, também liberam gases tóxicos e outras substâncias contaminantes durante a queima.</p>
+          <p>Os impactos ambientais englobam a contaminação de recursos naturais como a água e o solo, comprometendo as fontes de água potável e diminuindo a fertilidade do solo. Ainda vale mencionar a poluição do ar, que prejudica sua qualidade e contribui para o aquecimento global.</p>
+          <p>Os riscos à saúde humana são igualmente relevantes, uma vez que há a chance de intoxicação por gases tóxicos e metais pesados, principalmente aos responsáveis por realizar a reciclagem desse tipo de lixo. O aumento do volume de lixo pode inclusive contaminar alimentos e favorecer vetores de doenças, como mosquitos, ratos e baratas.</p>
+          <h1 class="title-paragraph">Como descartar e-lixo adequadamente</h1>
+          <p> O descarte de e-lixo nunca deve ser realizado no lixo comum, já que precisa de tratamento especial para não causar impactos negativos. Em vez disso leve-os em locais de coleta específicos, como:</p>
+          <p><b>Pontos de coleta:</b> locais fixos que são indicados pela prefeitura e empresas de reciclagem.</p>
+          <p><b>Empresas e cooperativas:</b> instituições certificadas de reciclagem, que fazem o desmonte e reaproveitamento das peças.</p>
+          <p><b>Fabricantes e lojas de varejo:</b> diversas lojas apresentam programas de logística reversa.</p>
+          <p><b>Iniciativas locais:</b> programas de coleta que são disponibilizados em diferentes organizações, como faculdades e prefeituras.</p>
+          <p>Antes do descarte, é recomendável formatar os aparelhos e HDs, para não compremeter seus dados pessoais e sua privacidade.</p>
+        </div>
+        <div id="search-container">
+          <div id="show-filter-container">
+            <button class="generic-button-1" id="filter-button" onclick="showFilter()">
+              <span class="material-symbols-outlined" id="filter-icon">filter_list</span>
+              <span>Filtro</span>
+            </button>
+            <span id="num-of-results"></span>
+          </div>
+          <div id="filter-container">
+            <div class="close-container">
+              <button class="close-button" onclick="closeFilter()">
+                <span class="material-symbols-outlined close-icon">close</span>
+              </button>
+            </div>
+            <div class="generic-internal-container">
+              <div class="filter-line"></div>
+              <div>
+                <button class="open-filter-button" onclick="changeOptionsDisplay('options-city', 'arrow-city')">
+                  <span>Cidade</span>
+                  <span class="material-symbols-outlined arrow-icon" id="arrow-city">keyboard_arrow_up</span>
+                </button>
+                <div class="filter-options" id="options-city">
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="cascavel-box" value="cascavel"/>
+                    <label for="cascavel-box">Cascavel</label>
+                  </div>
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="curitiba-box" value="curitiba" checked/>
+                    <label for="curitiba-box">Curitiba</label>
+                  </div>
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="foz-do-iguacu-box" value="foz-do-iguacu"/>
+                    <label for="foz-do-iguacu-box">Foz do Iguaçu</label>
+                  </div>
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="londrina-box" value="londrina"/>
+                    <label for="londrina-box">Londrina</label>
+                  </div>
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="pinhais-box" value="pinhais"/>
+                    <label for="pinhais-box">Pinhais</label>
+                  </div>
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="piraquara-box" value="piraquara"/>
+                    <label for="piraquara-box">Piraquara</label>
+                  </div>
+                  <div class="align-checkbox">
+                    <input type="checkbox" class="checkbox-city" id="sao-jose-dos-pinhais-box" value="sao-jose-dos-pinhais"/>
+                    <label for="sao-jose-dos-pinhais-box">São José dos Pinhais</label>
+                  </div>
+                </div>
+              </div>
+              <div class="filter-line"></div>
+              <div>
+                <button class="open-filter-button disabled-button">
+                  <span>Funcionamento</span>
+                  <span class="material-symbols-outlined arrow-icon" id="arrow-operating">keyboard_arrow_up</span>
+                </button>
+                <div class="filter-options" id="options-operating"></div>
+              </div>
+              <div class="filter-line"></div>
+              <button class="generic-button-1" id="apply-filters-button" onclick="updateResult()">Aplicar</button>
+            </div>
+          </div>
+          <div id="result-container"></div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="logo-container">
+        <img class="logo-image" src="./assets/image/icon-bitverde-white.png" alt="logo">
+        <span class="logo-text">Bit Verde</span>
+      </div>
+      <div class="footer-line"></div>
+      <span>Por Lucas Prudente e Matheus Prudente</span>
+    </footer>
+  </body>
+</html>
